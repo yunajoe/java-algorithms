@@ -1,0 +1,18 @@
+package codetree.novice_low;
+
+import java.util.Scanner;
+
+public class 홀수만출력 {
+    public static void main(String[] args) {
+        // Please write your code here.
+        Scanner sc = new Scanner(System.in);
+        int a, b;
+        a = sc.nextInt();
+        b = sc.nextInt();
+        for(int i=a; i<=b; i++){
+            if(i % 2 !=0){
+                System.out.print(i + " ");
+            }
+        }
+    }
+}
